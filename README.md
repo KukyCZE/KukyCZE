@@ -1,11 +1,13 @@
-<h1 align="center">~$ Hello, World. I'm Kuky 👋</h1>
+<h1 align="center">Hey, I'm Kuky</h1>
 
-<p align="center">IT student · web enthusiast · frontend dev learning backend</p>
-<p align="center"><sub>Linux and everything around the web</sub></p>
+<p align="center">IT student · web developer · Linux user</p>
+<p align="center"><sub>Building things for the web, mostly from the terminal</sub></p>
 
 ---
 
-## 🛠️ Stack
+## Stack
+
+**Web**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -15,7 +17,8 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+
+**Tools**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -23,14 +26,12 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## 🚀 Projects
+## Right now
 
-| Project | Description |
-| --- | --- |
-| Personal website | My own site, currently in the works. |
+- Building my personal website
+- Going deeper into Node.js and server-side development
+- Spending too much time customizing my Linux setup
 
-More to come as I build and publish things.
-
-## 🔗 Links
+## Find me
 
 [![guns.lol](https://img.shields.io/badge/guns.lol-kuky-181717?style=flat-square)](https://guns.lol/kuky)
