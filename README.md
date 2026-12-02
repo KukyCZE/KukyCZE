@@ -1,61 +1,27 @@
-<div align="center">
+<h1 align="center">Hi, I'm Kuky</h1>
 
-```
- _  __     _
-| |/ /   _| | ___   _
-| ' / | | | |/ / | | |
-| . \ |_| |   <| |_| |
-|_|\_\__,_|_|\_\\__, |
-                |___/
-```
-
-**IT student · frontend dev · learning backend**
-
-</div>
+<p align="center">IT student · frontend developer · learning backend</p>
+<p align="center"><sub>Web, Linux and everything in between</sub></p>
 
 ---
 
-```console
-kuky@github:~$ whoami
-Kuky - IT student, frontend developer, backend in progress
+## Stack
 
-kuky@github:~$ cat interests.txt
-web development
-linux and everything around it
-building things and breaking them (then fixing them)
-
-kuky@github:~$ cat status.txt
-currently building my personal website
-learning backend step by step
-```
-
-## Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,linux,bash,git,github,vscode&theme=dark" alt="tech stack" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Projects
 
-```console
-kuky@github:~$ ls projects/
-personal-website/    # coming soon
-```
+| Project | Description |
+| --- | --- |
+| Personal website | My own site, currently in the works. |
 
-Nothing public yet. Everything I build will show up here.
+More to come as I build and publish things.
 
 ## Links
 
-```console
-kuky@github:~$ cat links.txt
-```
-
-[![guns.lol](https://img.shields.io/badge/guns.lol-kuky-0d1117?style=for-the-badge&logo=link&logoColor=00ff9c&labelColor=0d1117&color=00ff9c)](https://guns.lol/kuky)
-
----
-
-```console
-kuky@github:~$ echo "thanks for stopping by"
-thanks for stopping by
-kuky@github:~$ _
-```
+[![guns.lol](https://img.shields.io/badge/guns.lol-kuky-181717?style=flat-square)](https://guns.lol/kuky)
